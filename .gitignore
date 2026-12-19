@@ -1,0 +1,16 @@
+data/*
+!data/annotations/
+data/annotations/*
+!data/annotations/OpenTargets_HighConfDisease.txt
+venv/
+.venv/
+explore/
+exp_*.py
+__pycache__/
+*.pyc
+*.pdf
+*.npz
+*.parquet
+*.csv
+*.pkl
+.pytest_cache/
