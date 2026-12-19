@@ -73,7 +73,7 @@ box(10.5, 0.5, bw, 3.3, 'Compound → gene retrieval\n487 compounds with\nknown 
 box(20.6, 0.5, bw, 3.3, 'Technical confounding & geometry\nexperiment / plate probes,\nspatial R², hubness skew,\nanisotropy, effective rank', '#eaf5ea', fs=20)
 ox = xs[-1] + w / 2
 ax.plot([ox, ox], [y0 - 0.08, 4.25], color='#333333', lw=2.8)
-ax.plot([0.4 + bw / 2, 20.6 + bw / 2], [4.25, 4.25], color='#333333', lw=2.8)
+ax.plot([0.4 + bw / 2, ox], [4.25, 4.25], color='#333333', lw=2.8, solid_capstyle='butt')
 for xc in [0.4 + bw / 2, 10.5 + bw / 2, 20.6 + bw / 2]:
     arrow(xc, 4.25, xc, 3.9)
 check_box_fit(fig, ax)
